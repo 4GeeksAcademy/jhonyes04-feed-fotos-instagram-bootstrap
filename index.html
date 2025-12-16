@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Post Instagram Photo Feed Bootstrap</title>
+</head>
+
+<body>
+    <!-- INICIO NAV -->
+    <nav class="navbar navbar-expand-lg bg-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-1" href="#">
+                <i class="fa-brands fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#modal">
+                            <span class="btn btn-success">
+                                Create a new post
+                            </span>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="dropdown-toggle btn btn-secondary" href="#" id="navbarDropdownMenuLink"
+                            data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            <i class="fas fa-cog"></i>
+                        </a>
+                        <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                            <a class="dropdown-item" href="#">Profile</a>
+                            <a class="dropdown-item" href="#">Accesibility</a>
+                            <a class="dropdown-item" href="#">Privacy and Data</a>
+                            <hr class="dropdown-divider">
+                            <a class="dropdown-item text-danger" href="#">Log out</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- FIN NAV -->
+
+    <!-- INICIO FORMULARIO MODAL -->
+    <div class="modal fade" id="modal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Create a new post</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form action="#">
+                    <div class="modal-body">
+                        <div class="form-group mb-3">
+                            <label for="caption" class="form-label">Caption:</label>
+                            <textarea name="caption" id="caption" class="form-control"
+                                placeholder="Add the caption of your post here"></textarea>
+                        </div>
+                        <div class="d-flex">
+                            <button class="btn btn-light me-2"><i class="fas fa-camera"></i></button>
+                            <button class="btn btn-light"><i class="fas fa-map-marker-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="submit" class="btn btn-success">Publish</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- FIN FORMULARIO MODAL -->
+
+    <!-- INICIO TABS -->
+    <!-- Tab de navegación -->
+    <div class="container mt-2">
+        <ul class="nav nav-pills justify-content-center">
+            <li class="nav-item" role="presentation">
+                <a href="#grid" class="nav-link" data-bs-toggle="pill" type="button" role="tab">
+                    <i class="fa-solid fa-table-cells"></i>
+                </a>
+            </li>
+            <li class="nav-item" role="presentation">
+                <a href="#list" class="nav-link active" data-bs-toggle="pill" type="button" role="tab">
+                    <i class="fa-solid fa-square"></i>
+                </a>
+            </li>
+        </ul>
+
+        <!-- Contenidos de los tabs -->
+        <div class="tab-content">
+            <!-- Tab de lista de imágenes -->
+            <div id="list" class="tab-pane fade col-12 col-md-8 col-lg-6 mx-auto mt-3 show active" role="tabpanel"
+                aria-labelledby="list-tab">
+                <!-- Imagen 1 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 1</h4>
+                        <span class="text-muted">01/01</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=1" alt="imagen 1" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 2 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 2</h4>
+                        <span class="text-muted">02/02</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=2" alt="imagen 2" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 3 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 3</h4>
+                        <span class="text-muted">03/03</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=3" alt="imagen 3" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 4 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 4</h4>
+                        <span class="text-muted">04/04</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=4" alt="imagen 4" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 5 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 5</h4>
+                        <span class="text-muted">05/05</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=5" alt="imagen 5" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 6 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 6</h4>
+                        <span class="text-muted">06/06</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=6" alt="imagen 6" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 7 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 7</h4>
+                        <span class="text-muted">07/07</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=7" alt="imagen 7" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 8 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 8</h4>
+                        <span class="text-muted">08/08</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=8" alt="imagen 8" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+
+                <!-- Imagen 9 -->
+                <div class="card mb-4">
+                    <div class="card-header d-flex justify-content-between align-items-center">
+                        <h4 class="card-title mb-0">Imagen 9</h4>
+                        <span class="text-muted">09/09</span>
+                    </div>
+
+                    <img src="https://picsum.photos/600/400?random=9" alt="imagen 9" class="img-fluid">
+
+                    <div class="card-body mb-2">
+                        <p class="card-text fw-bold">204 Likes</p>
+                        <p class="card-text">Este es un ejemplo de como puedes postear tus imágenes en Instagram</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="grid" class="tab-pane fade" role="tabpanel" aria-labelledby="grid-tab">
+                <div class="row g-2 py-3">
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=1" alt="imagen 1"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=2" alt="imagen 2"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=3" alt="imagen 3"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=4" alt="imagen 4"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=5" alt="imagen 5"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=6" alt="imagen 6"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=7" alt="imagen 7"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=8" alt="imagen 8"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4">
+                        <img src="https://picsum.photos/600/400?random=9" alt="imagen 9"
+                            class="img-fluid object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FIN TABS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
